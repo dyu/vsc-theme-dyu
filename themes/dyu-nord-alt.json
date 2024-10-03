@@ -7,7 +7,7 @@
     "focusBorder": "#3b4252",
     "foreground": "#d8dee9",
     "activityBar.background": "#2e3440",
-    "activityBar.dropBackground": "#3b4252",
+    // "activityBar.dropBackground": "#3b4252",
     "activityBar.foreground": "#d8dee9",
     "activityBar.activeBorder": "#88c0d0",
     "activityBar.activeBackground": "#3b4252",
@@ -43,7 +43,7 @@
     "dropdown.background": "#3b4252",
     "dropdown.border": "#3b4252",
     "dropdown.foreground": "#d8dee9",
-    "editorActiveLineNumber.foreground": "#d8dee9cc",
+    // "editorActiveLineNumber.foreground": "#d8dee9cc",
     "editorCursor.foreground": "#d8dee9",
     "editorHint.border": "#ebcb8b00",
     "editorHint.foreground": "#ebcb8b",
@@ -88,7 +88,7 @@
     "editorBracketHighlight.foreground6": "#88c0d0",
     "editorBracketHighlight.unexpectedBracket.foreground": "#bf616a",
     "editorCodeLens.foreground": "#4c566a",
-    "editorGroup.background": "#2e3440",
+    // "editorGroup.background": "#2e3440",
     "editorGroup.border": "#3b425201",
     "editorGroup.dropBackground": "#3b425299",
     "editorGroupHeader.border": "#3b425200",
@@ -190,6 +190,7 @@
     "minimapSlider.hoverBackground": "#434c5eaa",
 
     /* `notification.*` keys are legacy support for VS Code versions >1.21.0 */
+    /*
     "notification.background": "#3b4252",
     "notification.buttonBackground": "#434c5e",
     "notification.buttonForeground": "#d8dee9",
@@ -201,6 +202,7 @@
     "notification.infoForeground": "#2e3440",
     "notification.warningBackground": "#ebcb8b",
     "notification.warningForeground": "#2e3440",
+    */
 
     "notificationCenter.border": "#3b425200",
     "notificationCenterHeader.background": "#2e3440",
@@ -310,15 +312,15 @@
     "titleBar.inactiveForeground": "#d8dee966",
     "tree.indentGuidesStroke": "#616e88",
     "walkThrough.embeddedEditorBackground": "#2e3440",
-    "welcomePage.buttonBackground": "#434c5e",
-    "welcomePage.buttonHoverBackground": "#4c566a",
+    // "welcomePage.buttonBackground": "#434c5e",
+    // "welcomePage.buttonHoverBackground": "#4c566a",
     "widget.shadow": "#00000066"
   },
   "tokenColors": [
     {
       "settings": {
         "foreground": "#d8dee9ff",
-        "background": "#2e3440ff"
+        // "background": "#2e3440ff"
       }
     },
     {
@@ -417,7 +419,7 @@
       "scope": "invalid.deprecated",
       "settings": {
         "foreground": "#D8DEE9",
-        "background": "#EBCB8B"
+        // "background": "#EBCB8B"
       }
     },
     {
@@ -425,7 +427,7 @@
       "scope": "invalid.illegal",
       "settings": {
         "foreground": "#D8DEE9",
-        "background": "#BF616A"
+        // "background": "#BF616A"
       }
     },
     {
