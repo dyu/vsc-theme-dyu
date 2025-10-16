@@ -2,8 +2,13 @@
 	"name": "vsc-theme-dyu",
 	"displayName": "vsc-theme-dyu",
 	"description": "Modified vsc-theme-verdandi theme.",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/dyu/vsc-theme-dyu"
+	},
+	"license": "SEE LICENSE IN LICENSE.txt",
 	"publisher": "dyu",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"engines": {
 		"vscode": "^1.35.0"
 	},
